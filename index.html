@@ -1,4 +1,4 @@
-
+<!DOCTYPE html>
 <section id="studentDashboard" class="student-dashboard">
 
   <!-- Welcome Header -->
@@ -114,7 +114,6 @@
 
 </section>
 
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -355,24 +354,37 @@ color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap
   <div class="panel-title"><div class="panel-icon">🗓️</div><div><h3>Class Timetable</h3><p>Sample weekly class schedule</p></div></div>
   <div class="table-wrap"><table>
     <section id ="departments">
-     <h2>Department & Timetables<h2>
-     <div class="timetale-box">
-     <label>Select Department:</label>
-     <select id="department'
-      onchange="showTimetabel()">
-       <option value="Computer Science Engineering">computer science engennering</option>
+      
+    </h2>Department & Timetables<h2>
+     <div class="timetable-box">
+     <label for="department">Select
+       Department:</label>
+           <select id="department"
+  onchange="showTimetabel()">
+             <option value=">Choose Department</
+               option>
+       <option value="Computer Science Engineering">computer science enginnering</option>
        <option value="AIML">AIML</option>
        <option value="Civil engineering">civil engineering</option>
        <option value="Mechanical engineering">Mechanical Engineering</option>
        <option value="Information Science">Information Science</option>
        </select>
- <lable>Select Semester</lable>
-   <option value="semester">
+ <lable for="semester">Select Semester</lable>
+       <select id="semester"
+  onchange="showTimetable()">
+      <option value=">Choose Semestert</option>
    <option value="">choose Semester</option>               
-   <optionvalue="">1st Semester</option>
+   <option value="">1st Semester</option>
    <option value="">2nd Semester</option>
+       </select>
       </div>
-      <select>
+
+      <div id="timetable-result">
+        select your department and semester.
+      </div>
+
+    </selection>
+      
       </select>
          <select id="section</label>
       <select id="section">
