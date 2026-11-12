@@ -1,119 +1,62 @@
 <!DOCTYPE html>
-<section id="studentDashboard" class="student-dashboard">
+<html>
+<head>
+ <title>Student Profile</title>
+  <link rel="stylesheet"href="profile.css">
+</head>
+<body>
 
-  <!-- Welcome Header -->
-  <div class="student-welcome">
-    <div>
-      <span class="section-label">STUDENT PORTAL</span>
-      <h1>My Dashboard <span>👋</span></h1>
-      <p>Manage your academic profile and account securely.</p>
-    </div>
-    <div class="welcome-icon">🎓</div>
-  </div>
+   <div class="container">
 
-  <!-- Student Profile -->
-  <div class="profile-card">
-    <div class="profile-heading">
-      <div class="profile-avatar">👤</div>
-      <div>
-        <h2 id="studentName">Your Full Name</h2>
-        <p>First-Year Engineering Student</p>
-        <span class="status-badge">● Student Account</span>
-      </div>
-    </div>
+     <h1>Your Full Name</h1>
+     <p class="subtitle">First-Year Engineering student</p>
+     <div class="profile-card">
+       <h2> Student Account</h2>
 
-    <div class="profile-divider"></div>
+       <h3>Personal&Academic Information</h3>
+       <input type="text"id="admission"placeholder="Enter Admission Number"required>
+         <label>Department</label>
+         <select id="department"required>
+           <option value="">Select Department</option>
+           <option>Computer Science Engineering</option>
+           <option>AIML</option>
+           <option>IOT</option>
+           <option>Electronics and Communication</option>
+           <option>Civil Engineering </option>
+         </select>
 
-    <h3 class="card-heading">Personal & Academic Information</h3>
+       <label>Academic Year</label>
+       <select id="year">
+      <option>First Year </option>
+      <option>Second Year</option>
+       </select>
 
-    <div class="profile-grid">
-      <div class="profile-field">
-        <label>Admission Card Number</label>
-        <p id="admitCardNumber">Enter Admission Number</p>
-      </div>
+       <label>Semester </label>
+       <select id="semester">
+       <option>Semester 1</option>
+       <option>Semester 2</option>
+       </select>
 
-      <div class="profile-field">
-        <label>Username</label>
-        <p id="studentUsername">Your Student ID</p>
-      </div>
+       <label>College</label>
+    <input type="text"value="Rajarajeswari College of Engineering"readonly>
+           
+            <button type="submit">Save Profile</button>
+     </form>
+     </div>
+<div class="security-card">
+<h2>🔐Account Security</h2>
+  <p>Keep your student account protected.</p>
 
-      <div class="profile-field">
-        <label>Department</label>
-        <p>Computer Science & Engineering</p>
-        <p>AIML</p>
-        <P>IOT</P>
-        <P>Electronics and Communication</P>
-        <p>civil engineering</p>
-      
-       </div>
+<h3>🔑Pssword</h3>
+<p>Your password is private and protected.</p>
+  <button onclick="changePassword()">
+    Change Password 
+  </button>
 
-      <div class="profile-field">
-        <label>Academic Year</label>
-        <p>First Year</p>
-      </div>
-
-      <div class="profile-field">
-        <label>Semester</label>
-        <p>Semester 1</p>
-      </div>
-
-      <div class="profile-field">
-        <label>College</label>
-        <p>Rajarajeswari College of Engineering</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Account Security -->
-  <div class="security-card">
-    <div class="security-heading">
-      <div class="security-icon">🔐</div>
-      <div>
-        <h2>Account Security</h2>
-        <p>Keep your student account protected.</p>
-      </div>
-    </div>
-
-    <div class="password-row">
-      <div>
-        <h3>Password</h3>
-        <p>Your password is private and protected.</p>
-      </div>
-      <button type="button" class="change-password-btn"
-              id="togglePasswordForm">
-        🔑 Change Password
-      </button>
-    </div>
-
-    <form id="passwordForm" class="password-form hidden">
-      <label for="currentPassword">Current Password</label>
-      <input type="password" id="currentPassword"
-             autocomplete="current-password" required>
-
-      <label for="newPassword">New Password</label>
-      <input type="password" id="newPassword"
-             autocomplete="new-password"
-             minlength="12" required>
-
-      <label for="confirmPassword">Confirm New Password</label>
-      <input type="password" id="confirmPassword"
-             autocomplete="new-password"
-             minlength="12" required>
-
-      <p class="password-hint">
-        Use at least 12 characters. Never share your password.
-      </p>
-
-      <button type="submit" class="save-password-btn">
-        Update Password
-      </button>
-
-      <p id="passwordMessage" role="status"></p>
-    </form>
-  </div>
-
-</section>
-
+</div>
+   
+</div>
+  
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -277,8 +220,10 @@ color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap
  footer{flex-direction:column}
 }
 </style>
-</head> <script src="script.js"></script>
-<body>
+</head>
+<script src="profile.js"></script>
+</body>
+</html>
 
 <aside class="sidebar" id="sidebar">
   <div class="logo">
